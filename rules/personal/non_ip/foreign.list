@@ -1,0 +1,3 @@
+# Personal foreign-network overrides.
+# Example: DOMAIN-SUFFIX,example.com
+DOMAIN-SUFFIX,keai.si
